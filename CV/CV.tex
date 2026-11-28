@@ -1,0 +1,197 @@
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{TLCresume}
+\usepackage[normalem]{ulem}
+\usepackage{microtype}
+\usepackage{tabularx}
+\usepackage{array}
+
+\def\name{Murtaza Bookwala}
+\def\phone{+1 (619) 410-7719}
+\def\city{San Diego, CA}
+\def\email{mbookwala@ucsd.edu}
+\def\LinkedIn{bookwala}
+\def\github{msbookwala}
+\def\role{Structural Engineer}
+\def\portfoliourl{https://msbookwala.github.io/}
+\def\portfolioname{msbookwala.github.io}
+
+\definecolor{muted}{RGB}{90,90,90}
+\hypersetup{
+  colorlinks=true,
+  urlcolor=highlight,
+  linkcolor=highlight,
+  pdfauthor={Murtaza Bookwala},
+  pdftitle={Murtaza Bookwala - Curriculum Vitae}
+}
+\renewcommand{\arraystretch}{1.04}
+
+\newcommand{\cvrole}[4]{%
+  \subsection{{#1 \hfill #2}}
+  \subtext{#3 \hfill #4}
+}
+\newcommand{\cvschool}[4]{%
+  \subsection{{#1 \hfill #2}}
+  \subtexta{#3 \hfill #4}
+}
+\newenvironment{cventryitems}{%
+  \begin{zitemize}
+}{%
+  \end{zitemize}
+}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{doi:#1}}
+\newcommand{\Website}{\href{https://msbookwala.github.io/}{msbookwala.github.io}}
+\newcommand{\LinkedInURL}{\href{https://www.linkedin.com/in/bookwala}{linkedin.com/in/bookwala}}
+\newcommand{\GitHub}{\href{https://github.com/msbookwala}{github.com/msbookwala}}
+\begin{document}
+\pagestyle{others}
+\thispagestyle{first_page}
+Structural Engineering PhD candidate specializing in \textbf{solid \& structural analysis, computational mechanics, finite element analysis, and multiphysics modeling}. Experience developing and validating structural, thermal, dynamic, nonlinear-material, and lithium-ion battery models from first-principles formulations through large-scale HPC simulation. Hands-on with \textbf{Abaqus, ANSYS, COMSOL, PyBaMM, FEniCS/FEniCSx, MATLAB/Python}, optimization, uncertainty quantification, surrogate modeling, and simulation automation.
+
+\section{Education}
+\cvschool{University of California San Diego}{San Diego, CA}{PhD, Structural Engineering}{Sep. 2022 -- Present}
+\begin{cventryitems}
+  \item Research focus: advanced finite element methods, computational mechanics, and non-conforming mesh coupling.
+  \item GPA: 4.0/4.0.
+\end{cventryitems}
+\cvschool{University of California San Diego}{San Diego, CA}{MS, Structural Engineering -- Computational Mechanics and Numerical Methods}{Sep. 2022 -- Jun. 2024}
+\begin{cventryitems}
+  \item GPA: 4.0/4.0.
+\end{cventryitems}
+\cvschool{Indian Institute of Technology Roorkee}{Roorkee, India}{BTech, Civil Engineering -- Structural Engineering}{Jul. 2018 -- Jun. 2022}
+\begin{cventryitems}
+  \item GPA: 9.079/10.0.
+\end{cventryitems}
+\section{Research and Professional Experience}
+\cvrole{Graduate Student Researcher}{Oct. 2025 -- Present}{University of California San Diego -- Advisor: Prof. Petr Krysl}{San Diego, CA}
+\begin{cventryitems}
+  \item Develop finite element methods for solid mechanics and heat transfer on non-conforming meshes, with emphasis on mortar coupling, interface discretization, and scalable solution strategies.
+  \item Developed a skeleton-based mortar framework in which Lagrange multipliers are discretized independently of adjacent bulk meshes and coupling operators are assembled through common-refinement/union-mesh constructions.
+  \item Implement research methods in the open-source FinEtools ecosystem and develop \textbf{FinEtools3DMortar.jl} for three-dimensional non-conforming mesh coupling.
+\end{cventryitems}
+\cvrole{Graduate Student Researcher}{Oct. 2022 -- Oct. 2025}{University of California San Diego -- Advisor: Prof. H. Alicia Kim}{San Diego, CA}
+\begin{cventryitems}
+  \item Developed large-scale level-set topology optimization frameworks for electric-aircraft battery structures, cooling plates, heat exchangers, and phase-change-material thermal management systems.
+  \item Coupled finite element, CFD, thermal, structural, and Doyle--Fuller--Newman electrochemical models for multidisciplinary design and optimization.
+  \item Contributed to \textbf{ParaLeSTO}; performed distributed-memory simulations using MPI and SLURM on San Diego Supercomputer Center systems, including battery-pack optimization models exceeding 50 million degrees of freedom.
+  \item Developed and validated finite element models for electro-chemo-thermal battery behavior and shape optimization of porous-electrode lithium-ion batteries.
+\end{cventryitems}
+\cvrole{Graduate Student Intern, XCP-5}{Aug. 2024 -- Aug. 2025}{Los Alamos National Laboratory}{Los Alamos, NM}
+\begin{cventryitems}
+  \item Developed a large-scale finite element model of dislocation-transport-informed polycrystal plasticity using the MOOSE framework.
+  \item Developed the open-source \textbf{DiscoFlux} software for large-scale simulations and deployed workflows on the Chicoma supercomputer.
+  \item Performed simulation analysis and visualization using ParaView and Python automation/macros.
+\end{cventryitems}
+\cvrole{Data Scientist}{Jan. 2022 -- Jul. 2022}{JAVIS Technologies}{Mumbai, India}
+\begin{cventryitems}
+  \item Developed computer-vision models for extracting tabular data from scanned invoice images and improved extraction accuracy through model tuning and optimization.
+\end{cventryitems}
+\cvrole{Structural Engineering Intern}{May 2021 -- Aug. 2021}{Rathi Consultancy}{Jalgaon, India}
+\begin{cventryitems}
+  \item Designed and analyzed multi-story structural systems using STAAD Pro, ETABS, and SAFE; prepared structural drawings and design documentation in AutoCAD.
+  \item Performed field investigations and surveys, prepared technical reports and presentations.
+\end{cventryitems}
+\cvrole{Undergraduate Research Assistant}{2019 -- 2022}{Indian Institute of Technology Roorkee}{Roorkee, India}
+\begin{cventryitems}
+  \item Investigated RC--masonry structures under blast loading; explored machine-learning homogenization of fiber--matrix composites; and developed deep-learning methods for inverse problems and structural topology optimization.
+\end{cventryitems}
+\section{Teaching Experience}
+\cvrole{Instructor, SE 131A -- Finite Element Method}{Summer 2026}{University of California San Diego}{San Diego, CA}
+\begin{cventryitems}
+  \item Instructor of record for an undergraduate finite element methods course covering variational formulations, element interpolation, numerical integration, assembly, boundary conditions, and practical finite element analysis.
+\end{cventryitems}
+\cvrole{Teaching Assistant}{2025 -- Present}{University of California San Diego}{San Diego, CA}
+\begin{cventryitems}
+  \item Supported instruction in finite element methods, vibrations, structural dynamics, and aerospace structural mechanics through problem-solving sessions, office hours, grading, and guidance on numerical implementation.
+\end{cventryitems}
+\cvrole{Undergraduate Teaching Assistant}{2020 -- 2022}{Indian Institute of Technology Roorkee}{Roorkee, India}
+\begin{cventryitems}
+  \item Assisted in core civil/structural engineering courses, including student support in numerical methods, structural analysis, and engineering mechanics.
+\end{cventryitems}
+\section{Peer-Reviewed Journal Articles}
+\begin{enumerate}[label={[J\arabic*]}]
+  \item A. T. R. Guibert, \textbf{M. Bookwala}, V. Pimanov, and H. A. Kim, ``Thermal-fluid-electrochemical topology optimization of lithium-ion cooling plates via a level-set approach,'' \textit{Journal of Energy Storage}, vol. 141, 119242, 2026. \DOI{10.1016/j.est.2025.119242}.
+  \item A. T. R. Guibert, \textbf{M. Bookwala}, M. Pozzi, and H. A. Kim, ``Introducing large-scale multiphysics topology optimization for electric aircraft battery pack design,'' \textit{Computers \& Structures}, vol. 313, 107748, 2025. \DOI{10.1016/j.compstruc.2025.107748}.
+  \item A. T. R. Guibert, \textbf{M. Bookwala}, and H. A. Kim, ``Level-set topology optimization of heat sinks with phase-change material,'' \textit{International Journal of Heat and Mass Transfer}, vol. 231, 125818, 2024. \DOI{10.1016/j.ijheatmasstransfer.2024.125818}.
+  \item A. T. R. Guibert, A. Cronk, \textbf{M. Bookwala}, M. R. Mehta, Y. S. Meng, J. W. Lawson, and H. A. Kim, ``Thermo-electrochemical level-set topology optimization of a heat exchanger for lithium-ion batteries for electric vertical take-off and landing vehicles,'' \textit{Applied Thermal Engineering}, vol. 250, 123461, 2024. \DOI{10.1016/j.applthermaleng.2024.123461}.
+  \item R. Dvorak, \textbf{M. Bookwala}, et al., ``Localized Lagrange multipliers with weak enforcement of constraints and Mortar method equivalence,'' \textit{Computer Methods in Applied Mechanics and Engineering}, vol. 464, Part B, 119519, 2027. \DOI{10.1016/j.cma.2026.119519}.
+
+\end{enumerate}
+\section{Peer-Reviewed Conference Papers}
+\begin{enumerate}[label={[C\arabic*]}]
+  \item A. T. R. Guibert, A. D\'iaz-Flores Caminero, \textbf{M. Bookwala}, and H. A. Kim, ``Optimizing Electric Aircraft Batteries: Tackling Flight and Material Uncertainties with Robust Designs Using a Multifidelity Approach,'' \textit{AIAA AVIATION 2026 Forum}, San Diego, CA, Jun. 8--12, 2026. \DOI{10.2514/6.2026-4780}.
+  \item \textbf{M. Bookwala}, A. T. R. Guibert, F. Agnelli, and H. A. Kim, ``Shape Optimization of Porous Electrode Batteries,'' \textit{AIAA SciTech 2025 Forum}, Orlando, FL, Jan. 6--10, 2025. \DOI{10.2514/6.2025-1747}.
+  \item A. T. R. Guibert, \textbf{M. Bookwala}, and H. A. Kim, ``Design of Electric Aircraft Battery Packs Embedded with Phase-Change Material via Level-Set Topology Optimization,'' \textit{AIAA SciTech 2025 Forum}, Orlando, FL, Jan. 6--10, 2025. \DOI{10.2514/6.2025-0969}.
+  \item A. T. R. Guibert, \textbf{M. Bookwala}, A. Cronk, Y. S. Meng, and H. A. Kim, ``Thermo-Mechanical Level-Set Topology Optimization of an eVTOL Battery Pack,'' \textit{AIAA SciTech 2024 Forum}, Orlando, FL, Jan. 8--12, 2024. \DOI{10.2514/6.2024-2362}.
+  \item A. T. R. Guibert, \textbf{M. Bookwala}, A. Cronk, Y. S. Meng, and H. A. Kim, ``Thermo-mechanical level-set topology optimization of a load carrying battery pack for electric aircraft,'' \textit{AeroBest 2023}, Lisbon, Portugal, Jul. 19--21, 2023. \href{https://arxiv.org/abs/2307.16521}{arXiv:2307.16521}.
+\end{enumerate}
+\section{Manuscripts Under Review / In Preparation}
+\begin{enumerate}[label={[M\arabic*]}]
+  \item \textbf{M. Bookwala} and P. Krysl, ``Skeleton-based Mortar Method for Tying of Non-conforming Meshes,'' manuscript under review, 2026.
+  \item \textbf{M. Bookwala} and P. Krysl, ``3D Mortar Method for Tying of Non-conforming Meshes based on a skeleton,'' manuscript under review, 2026.
+  \item \textbf{M. Bookwala} and P. Krysl, ``Coherent Nodal clusters for tying of Non-conforming Meshes using Mortar Methods,'' manuscript under preparation, 2026.
+
+
+\end{enumerate}
+\section{Awards and Honors}
+\begin{zitemize}
+  \item \textbf{2025 AIAA Multidisciplinary Design Optimization Technical Committee Best Paper Award}, for ``Design of Electric Aircraft Battery Packs Embedded with Phase-Change Material via Level-Set Topology Optimization'' (AIAA 2025-0969); recognition presented at AIAA SciTech 2026.
+\end{zitemize}
+\section{Conferences Attended}
+% IMPORTANT: Authorship establishes conference-paper participation, not necessarily physical attendance.
+% Remove any meeting below that you did not personally attend.
+\begin{zitemize}
+  \item WCSMO 16, Kobe, Japan, May 18--23, 2024.
+  \item AIAA AVIATION 2026 Forum, San Diego, California, Jun. 8--12, 2026.
+  \item AIAA SciTech Forum 2025, Orlando, Florida, Jan. 6--10, 2025.
+  \item WCCM-PANACM 2024, Vancouver Canada, July. 21-26, 2024.
+  \item AIAA SciTech Forum 2024, Orlando, Florida, Jan. 8--12, 2024.
+  \item AeroBest 2023, Lisbon, Portugal, Jul. 19--21, 2023.
+\end{zitemize}
+\section{Open-Source Software and Research Code}
+\begin{zitemize}
+  \item \textbf{FinEtools3DMortar.jl} -- developer/co-author; Julia implementation of three-dimensional skeleton-based mortar coupling for non-conforming finite element meshes.
+  \item \textbf{FinEtools ecosystem} -- contributor to finite element functionality for solid mechanics and heat transfer; public repositories include FinEtools, FinEtoolsDeforLinear, FinEtoolsHeatDiff, and related tools.
+  \item \textbf{DiscoFlux} -- developer; software for large-scale dislocation-transport-informed polycrystal plasticity workflows at Los Alamos National Laboratory.
+  \item \textbf{ParaLeSTO} -- contributor; large-scale level-set topology optimization software used for structural, thermal, battery, and multiphysics design studies.
+\end{zitemize}
+\section{Selected Research Highlights}
+\begin{zitemize}
+  \item \textbf{Non-conforming finite element coupling:} developed mortar formulations with independent skeleton meshes, common refinement, Lagrange multipliers, and scalable iterative solution strategies for multi-domain finite element models.
+  \item \textbf{Electric-aircraft battery optimization:} developed multiphysics topology optimization workflows coupling structural loads, thermal transport, CFD, and high-fidelity electrochemical battery models; demonstrated models exceeding 50 million DOF.
+  \item \textbf{Porous-electrode battery shape optimization:} developed a multiscale finite element implementation of the Doyle--Fuller--Newman equations and adjoint-based sensitivities for level-set shape optimization.
+  \item \textbf{Crystal plasticity and HPC:} developed MOOSE-based large-scale finite element simulations of dislocation-transport-informed polycrystal plasticity and post-processing workflows on LANL HPC systems.
+\end{zitemize}
+\section{Technical Skills}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.24\textwidth} X}
+Computational mechanics & Finite element analysis; nonlinear stress analysis; dynamics \& vibrations; mortar methods; domain decomposition; topology/shape optimization; thermo-mechanical analysis; heat transfer; CFD; multiphysics/multiscale modeling; battery mathematical modeling; crystal plasticity; SciML.\\
+Programming & Julia, Python, C++, MATLAB; Git; MPI; SLURM; scientific software development and automation.\\
+CAE / scientific software & Abaqus/Standard, Abaqus/Explicit, ANSYS Mechanical, COMSOL, FEniCS/FEniCSx, MOOSE, ParaView, PyBaMM, FinEtools, ParaLeSTO.\\
+Engineering software & SolidWorks, AutoCAD, ETABS, SAFE, STAAD Pro.\\
+Documentation / productivity & \LaTeX, Microsoft Office.\\
+Methods &  Uncertainty quantification, root cause analysis, model verification and validation,  quantitative risk analysis, optimization, surrogate modeling, high-performance computing.
+\end{tabularx}
+\section{Professional Memberships}
+\begin{zitemize}
+  \item American Institute of Aeronautics and Astronautics (AIAA), Student Member.
+\end{zitemize}
+\section{Outreach, Leadership, and Volunteering}
+\begin{zitemize}
+  \item \textbf{Department Representative}, Graduate and Professional Students Association, University of California San Diego.
+  \item \textbf{Editor}, Kshitij Magazine, Indian Institute of Technology Roorkee.
+  \item \textbf{Editor}, WatchOut! News Agency, Indian Institute of Technology Roorkee.
+  \item \textbf{Secretary}, Quizzing Society, Indian Institute of Technology Roorkee.
+  \item \textbf{Volunteer}, National Social Service Scheme, Indian Institute of Technology Roorkee.
+\end{zitemize}
+% \section{Research Advisors and Collaborations}
+% \begin{zitemize}
+%   \item Prof. Petr Krysl -- computational mechanics, finite element methods, mortar coupling, UC San Diego.
+%   \item Prof. H. Alicia Kim -- topology optimization and multiphysics design, UC San Diego.
+%   \item Dr. Abigail Hunter -- polycrystal plasticity and computational materials, Los Alamos National Laboratory.
+%   \item Prof. Shubhankar Roy Chowdhury -- composite homogenization and machine learning, IIT Roorkee.
+%   \item Prof. Anupam Chakrabarti -- deep learning for inverse problems and topology optimization, IIT Roorkee.
+%   \item Prof. Pradeep Bhargava -- computational structural response under blast loading, IIT Roorkee.
+% \end{zitemize}
+\vspace{0.5em}
+{\small\textcolor{muted}{Last updated: October 2026}}
+\end{document}
